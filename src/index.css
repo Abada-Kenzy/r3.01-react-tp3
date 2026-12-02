@@ -233,9 +233,7 @@ p {
   color: var(--bg);
   transition: transform var(--motion-base) var(--ease-standard);
 }
-.carte-sombre:hover {
-  transform: scale(1.02);
-}
+
 .carte-sombre h3 {
   color: var(--bg);
 }
