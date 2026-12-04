@@ -1,4 +1,10 @@
+import Salut from './components/Salut.jsx'
 
-export default function App({}) {
-    return <h1>Début du TP</h1>
+export default function App() {
+    return (
+        <>
+            <Salut prenom="Alice" nom="Martin" />
+            <Salut prenom="Bob" nom="Leroy" />
+        </>
+    )
 }
