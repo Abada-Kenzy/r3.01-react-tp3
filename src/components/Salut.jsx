@@ -1,3 +1,7 @@
-export default function Salut(props) {
-    return <p>Bonjour {props.prenom} {props.nom} ! Bienvenue sur ReactCamp.</p>
+export default function Salut({ prenom, nom, ville }) {
+    if (!ville) {
+        return <p>Bonjour {prenom} {nom} ! Bienvenue sur ReactCamp.</p>
+    }
+
+    return <p>Bonjour {prenom} {nom}, de {ville} !</p>
 }
